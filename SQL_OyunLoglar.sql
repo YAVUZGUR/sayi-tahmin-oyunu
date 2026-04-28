@@ -1,0 +1,9 @@
+CREATE TABLE OyunLoglar
+(
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    OyuncuAdi NVARCHAR(50) NOT NULL,
+    HedefSayi NVARCHAR(4) NOT NULL,
+    HamleSayisi INT NOT NULL,
+    Sure INT NOT NULL,
+    Tarih DATETIME NOT NULL
+);
